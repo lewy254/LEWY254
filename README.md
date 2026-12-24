@@ -1,55 +1,17 @@
-<h2 align="left">Hobbyst</h2>
+# Lewis Ogamba
 
-###
+I’m a computer science student based in Kenya. I got into programming because I wanted to understand how games work. These days I build apps for phones and the Mac.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" height="30" alt="vim logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="30" alt="cmake logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="30" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sdl/sdl-original.svg" height="30" alt="sdl logo"  />
-</div>
+[Portfolio](https://lewy.cc) · [Blog](https://lewy.cc/blog) · [LinkedIn](https://www.linkedin.com/in/lewis-ogamba-277038333/) · [YouTube](https://www.youtube.com/@Lewy.O)
 
-###
+## What I’m building
 
-<img align="right" height="160" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDc4aGF0Z2R0YmMyZW1wMHNwemo1eHNzZmhidWF1NnlmbDZwZzMwdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QHE5gWI0QjqF2/200.webp"  />
+### 🟢 [Liin](https://liin.ca)
 
-###
+A habit app for iOS and Android. Pick a daily goal, share proof with friends when you follow through, and earn rewards along the way. I’m building the mobile app in Flutter and the backend on Cloudflare Workers and D1.
 
-<div align="left">
-  <a href="http://www.youtube.com/@Lewy.O" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+### 🟣 [Veenie](https://veenie.app)
 
-###
+A native Mac video editor for devlogs and code walkthroughs. You can record your screen, zoom in on a click, and animate a code snippet alongside the footage. I use SwiftUI for the editor and ScreenCaptureKit for recording.
+
+[Read the project notes on my blog →](https://lewy.cc/blog/liin-and-veenie)
