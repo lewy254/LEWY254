@@ -1,6 +1,6 @@
 # Lewis Ogamba
 
-I’m a computer science student based in Kenya. I got into programming because I wanted to understand how games work. These days I build apps for phones and the Mac.
+I’m a computer science student based in Canada. I got into programming because I wanted to understand how games work. These days I build apps for phones and the Mac.
 
 [Portfolio](https://lewy.cc) · [Blog](https://lewy.cc/blog) · [LinkedIn](https://www.linkedin.com/in/lewis-ogamba-277038333/) · [YouTube](https://www.youtube.com/@Lewy.O)
 
