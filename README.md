@@ -10,7 +10,7 @@ I’m an Economics and computer science student based in Canada. I love tinkerin
 
 An accountability application for iOS and Android. You curate your list of goals, and your friends keep you accountable by checking your proof. 
 
-### 🟣 [Veenie](https://veenie.app)
+### 🟣 [Veenie](https://lewy.cc/veenie)
 
 A native Mac video editor for devlogs and code walkthroughs. You can record your screen, create custom screen recording videos, and animate alongside the footage.
 
